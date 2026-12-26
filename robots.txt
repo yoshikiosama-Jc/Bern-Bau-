@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beispiel-adresse.netlify.app/sitemap.xml
