@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://beispiel-adresse.netlify.app/sitemap.xml
+Sitemap: https://bern-bau-demo.netlify.app/sitemap.xml

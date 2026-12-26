@@ -18,9 +18,9 @@ Website für eine **erfundene** Bau- und Renovationsfirma in Bern. Fiktives Port
 
 Es gibt keinen Build-Schritt und keine Abhängigkeiten. Die Dateien lassen sich so hochladen, wie sie sind.
 
-## Nach dem Veröffentlichen anpassen
+## Adresse
 
-`beispiel-adresse.netlify.app` in allen HTML-Dateien, `robots.txt` und `sitemap.xml` durch die echte Adresse ersetzen.
+Die Website ist für `https://bern-bau-demo.netlify.app` eingerichtet. Bei einer anderen Adresse in allen HTML-Dateien, `robots.txt` und `sitemap.xml` ersetzen.
 
 ## Für einen echten Kunden umbauen
 
